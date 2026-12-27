@@ -174,10 +174,15 @@ I use molecular and periodic electronic-structure calculations and molecular dyn
 
 ## Computational toolkit
 
-- **Electronic structure:** Gaussian · ORCA · Quantum ESPRESSO · CP2K
-- **Atomistic modelling:** ASE · molecular dynamics · machine-learning potentials
-- **Data science:** Python · graph neural networks · statistical modelling · scientific visualisation
-- **Research workflows:** HPC · reproducible analysis · validation against experimental and literature evidence
+- **Quantum chemistry & electronic structure:** Gaussian · ORCA · Spartan · Quantum ESPRESSO · SIESTA · CP2K · JDFTx · xTB · CREST
+- **Molecular dynamics & atomistic simulation:** GROMACS · LAMMPS · PLUMED · MACE · ASE
+- **Electronic transport & materials modelling:** Wannier90 · Kwant · sisl · SIMsalabim · ONCVPSP
+- **Wavefunction, spectroscopy & chemical analysis:** Multiwfn · TheoDORE · JANPA · PHREEQC
+- **Molecular visualisation & structure preparation:** GaussView · ChemDraw · Avogadro · Mercury · OVITO · AIMAll
+- **Machine learning & scientific computing:** Python · graph neural networks · statistical modelling · NumPy/SciPy · MATLAB · scientific visualisation
+- **Research infrastructure:** Linux · Nectar · Kunanyi HPC · PBS · reproducible workflows · validation against experimental and literature evidence
+
+
 ## Open research
 
 - [First-principles CO₂ reduction workflow](https://github.com/Mor-cod/co2rr-first-principles)
