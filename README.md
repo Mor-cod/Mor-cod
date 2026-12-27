@@ -36,14 +36,14 @@ I investigate reaction mechanisms, redox-active catalysts and chemical interacti
 
 ## Chemical sensors
 
-<img src="assets/sensors.svg" alt="Chemical sensors" width="100%">
+<img src="assets/sensors-v3.svg" alt="Chemical sensors" width="100%">
 
 My sensing research explores molecular recognition, photophysical response and the origins of fluorescence in chemical probes and nanoscale materials.
 
 <p align="center">
-  <img src="assets/project-chemosensor.svg" width="48%" alt="Molecular chemosensors">
+  <img src="assets/project-chemosensor-v3.svg" width="48%" alt="Molecular chemosensors">
   <img src="assets/project-carbon-dots.svg" width="48%" alt="Carbon dots &amp; nanoprobes">
-  <img src="assets/project-mg-sensor.svg" width="48%" alt="Mg²⁺ fluorescent chemosensor">
+  <img src="assets/project-mg-sensor-v3.svg" width="48%" alt="Mg²⁺ fluorescent chemosensor">
   <img src="assets/project-pb-sensor.svg" width="48%" alt="Pb²⁺ ratiometric sensing">
   <img src="assets/project-silicon-probes.svg" width="48%" alt="Silicon nanoprobes">
 </p>
@@ -51,12 +51,12 @@ My sensing research explores molecular recognition, photophysical response and t
 
 ## Machine learning for chemistry
 
-<img src="assets/machine-learning.svg" alt="Machine learning for chemistry" width="100%">
+<img src="assets/machine-learning-v3.svg" alt="Machine learning for chemistry" width="100%">
 
 I develop structure–property relationships using molecular descriptors, graph neural networks and machine-learning interatomic potentials, with physics-based validation.
 
 <p align="center">
-  <img src="assets/project-aryl-gnn.svg" width="48%" alt="Fate-aware aryl iodide GNN">
+  <img src="assets/project-aryl-gnn-v3.svg" width="48%" alt="Fate-aware aryl iodide GNN">
   <img src="assets/project-gnn-2d.svg" width="48%" alt="Two-dimensional materials">
   <img src="assets/project-ibx-potential.svg" width="48%" alt="IBX solubility &amp; atomistic potentials">
 </p>
@@ -69,7 +69,7 @@ I develop structure–property relationships using molecular descriptors, graph 
 My work connects computational reaction design with experimental organic chemistry, focusing on selective oxidation and catalytic transformations.
 
 <p align="center">
-  <img src="assets/project-ibx-synthesis.svg" width="48%" alt="Hypervalent iodine reagent design">
+  <img src="assets/project-ibx-synthesis-v3.svg" width="48%" alt="Hypervalent iodine reagent design">
 </p>
 
 
