@@ -28,14 +28,6 @@ I investigate reaction mechanisms, redox-active catalysts and chemical interacti
   <a href="projects/distance.md"><img src="assets/project-distance.svg" width="48%" alt="Distance-aware catalysis"></a>
 </p>
 
-
-
-### Published research highlight: Copper photoredox catalysis
-
-<p align="center"><a href="https://doi.org/10.1039/d5sc06553d"><img src="assets/published-copper-figure6.jpg" width="85%" alt="Published DFT free-energy profiles for competing copper-photocatalysed ATRA pathways"></a></p>
-
-*Figure 6, Shiri, Jamshidi, Hadidi, Stranger and Ariafard, Chemical Science 17 (2026), 3224–3239. [DOI: 10.1039/d5sc06553d](https://doi.org/10.1039/d5sc06553d). © The authors, RSC; reproduced unchanged under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).*
-
 ## Chemical sensors
 
 <img src="assets/sensors-v3.svg" alt="Chemical sensors" width="100%">
