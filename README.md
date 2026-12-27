@@ -27,6 +27,13 @@ I investigate reaction mechanisms, redox-active catalysts and chemical interacti
 </p>
 
 
+
+### Published research highlight: Copper photoredox catalysis
+
+<p align="center"><a href="https://doi.org/10.1039/d5sc06553d"><img src="assets/published-copper-figure6.jpg" width="85%" alt="Published DFT free-energy profiles for competing copper-photocatalysed ATRA pathways"></a></p>
+
+*Figure 6, Shiri, Jamshidi, Hadidi, Stranger and Ariafard, Chemical Science 17 (2026), 3224–3239. [DOI: 10.1039/d5sc06553d](https://doi.org/10.1039/d5sc06553d). © The authors, RSC; reproduced unchanged under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).*
+
 ## Chemical sensors
 
 <img src="assets/sensors.svg" alt="Chemical sensors" width="100%">
@@ -72,9 +79,11 @@ My work connects computational reaction design with experimental organic chemist
 
 I study hypervalent iodine reagents and redox processes to understand structure–reactivity relationships and support the design of new organic transformations.
 
-<p align="center">
-  <img src="assets/project-ibx-redox.svg" width="48%" alt="Hypervalent iodine oxidation">
-</p>
+<p align="center"><a href="https://doi.org/10.1016/j.cplett.2026.143105"><img src="assets/cpl-front-cover-901.jpg" width="52%" alt="Chemical Physics Letters front cover, Volume 901, 16 January 2027, featuring Morteza Jamshidi, Jason A. Smith and Brian F. Yates, Article 143105"></a></p>
+
+**Featured on the front cover of Chemical Physics Letters, Volume 901 (16 January 2027).** [Structure–reactivity relationships in IBX-mediated alcohol oxidation: Insights from DFT and machine learning](https://doi.org/10.1016/j.cplett.2026.143105), Morteza Jamshidi, Jason A. Smith and Brian F. Yates. Cover image courtesy of Elsevier, provided by the author; reproduced unchanged.
+
+
 
 
 ## Density functional theory & molecular dynamics
@@ -95,17 +104,19 @@ I use molecular and periodic electronic-structure calculations and molecular dyn
 
 ## Selected peer-reviewed publications
 
-| Topic | Publication |
-|:--|:--|
-| IBX reactivity and machine learning | [Structure–reactivity relationships in IBX-mediated alcohol oxidation: Insights from DFT and machine learning](https://doi.org/10.1016/j.cplett.2026.143105) · *Chemical Physics Letters* |
-| Hypervalent iodine oxidation | [Uncovering an IS-PC2ET Mechanism that Facilitates I(III)-to-I(V) Oxidation: an Experimental and Computational Study](https://doi.org/10.1021/acs.inorgchem.5c02643) · *Inorganic Chemistry* |
-| Copper photoredox catalysis | [Uncovering outer-sphere mechanisms governing chemoselectivity in copper-photocatalyzed ATRA reactions](https://doi.org/10.1039/d5sc06553d) · *Chemical Science* |
-| Manganese water oxidation | [Hydroxide anion attack governs O–O bond formation in water oxidation catalysed by a mononuclear manganese complex](https://doi.org/10.1039/d6dt00843g) · *Dalton Transactions* |
-| Fluorescence and carbon dots | [Resolving the Multiple Emission Centers in Carbon Dots](https://doi.org/10.1021/acs.jpclett.8b02043) · *Journal of Physical Chemistry Letters* |
-| Binuclear gold photoredox | [Mechanistic Discovery of a Nucleophile–Electrophile Coupling Mechanism in Binuclear Gold(I)-Catalyzed Photoredox Alkynylation](https://doi.org/10.1021/acs.inorgchem.5c04207) · *Inorganic Chemistry* |
-| Chromophore doping | [In Situ Chromophore Doping: A New Mechanism for the Long-Wavelength Emission of Carbon Dots](https://doi.org/10.1021/acs.jpcc.0c00833) · *Journal of Physical Chemistry C* |
-| Magnesium ion sensing | [A highly selective fluorescent chemosensor for Mg²⁺ ion in aqueous solution using density function theory calculations](https://doi.org/10.1016/j.molstruc.2016.06.005) · *Journal of Molecular Structure* |
-| Lead ion sensing | [An ideal ratiometric fluorescent probe provided by the surface modification of carbon dots for the determination of Pb²⁺](https://doi.org/10.1016/j.snb.2022.132243) · *Sensors and Actuators B: Chemical* |
+| Topic | Publication | Visual preview |
+|:--|:--|:--:|
+| IBX reactivity and machine learning | [Structure–reactivity relationships in IBX-mediated alcohol oxidation: Insights from DFT and machine learning](https://doi.org/10.1016/j.cplett.2026.143105) · *Chemical Physics Letters* | <a href="https://doi.org/10.1016/j.cplett.2026.143105"><img src="assets/cpl-front-cover-901.jpg" width="104" alt="Journal front cover"></a><br><sub>Journal front cover</sub> |
+| Hypervalent iodine oxidation | [Uncovering an IS-PC2ET Mechanism that Facilitates I(III)-to-I(V) Oxidation: an Experimental and Computational Study](https://doi.org/10.1021/acs.inorgchem.5c02643) · *Inorganic Chemistry* | <a href="https://doi.org/10.1021/acs.inorgchem.5c02643"><img src="assets/pub-iodine-oxidation.svg" width="160" alt="Conceptual illustration"></a><br><sub>Conceptual illustration</sub> |
+| Copper photoredox catalysis | [Uncovering outer-sphere mechanisms governing chemoselectivity in copper-photocatalyzed ATRA reactions](https://doi.org/10.1039/d5sc06553d) · *Chemical Science* | <a href="https://doi.org/10.1039/d5sc06553d"><img src="assets/published-copper-graphical-abstract.jpg" width="160" alt="Original graphical abstract"></a><br><sub>Original graphical abstract</sub> |
+| Manganese water oxidation | [Hydroxide anion attack governs O–O bond formation in water oxidation catalysed by a mononuclear manganese complex](https://doi.org/10.1039/d6dt00843g) · *Dalton Transactions* | <a href="https://doi.org/10.1039/d6dt00843g"><img src="assets/pub-manganese.svg" width="160" alt="Conceptual illustration"></a><br><sub>Conceptual illustration</sub> |
+| Fluorescence and carbon dots | [Resolving the Multiple Emission Centers in Carbon Dots](https://doi.org/10.1021/acs.jpclett.8b02043) · *Journal of Physical Chemistry Letters* | <a href="https://doi.org/10.1021/acs.jpclett.8b02043"><img src="assets/pub-carbon-emission.svg" width="160" alt="Conceptual illustration"></a><br><sub>Conceptual illustration</sub> |
+| Binuclear gold photoredox | [Mechanistic Discovery of a Nucleophile–Electrophile Coupling Mechanism in Binuclear Gold(I)-Catalyzed Photoredox Alkynylation](https://doi.org/10.1021/acs.inorgchem.5c04207) · *Inorganic Chemistry* | <a href="https://doi.org/10.1021/acs.inorgchem.5c04207"><img src="assets/pub-gold-photoredox.svg" width="160" alt="Conceptual illustration"></a><br><sub>Conceptual illustration</sub> |
+| Chromophore doping | [In Situ Chromophore Doping: A New Mechanism for the Long-Wavelength Emission of Carbon Dots](https://doi.org/10.1021/acs.jpcc.0c00833) · *Journal of Physical Chemistry C* | <a href="https://doi.org/10.1021/acs.jpcc.0c00833"><img src="assets/pub-chromophore.svg" width="160" alt="Conceptual illustration"></a><br><sub>Conceptual illustration</sub> |
+| Magnesium ion sensing | [A highly selective fluorescent chemosensor for Mg²⁺ ion in aqueous solution using density function theory calculations](https://doi.org/10.1016/j.molstruc.2016.06.005) · *Journal of Molecular Structure* | <a href="https://doi.org/10.1016/j.molstruc.2016.06.005"><img src="assets/pub-mg-sensor.svg" width="160" alt="Conceptual illustration"></a><br><sub>Conceptual illustration</sub> |
+| Lead ion sensing | [An ideal ratiometric fluorescent probe provided by the surface modification of carbon dots for the determination of Pb²⁺](https://doi.org/10.1016/j.snb.2022.132243) · *Sensors and Actuators B: Chemical* | <a href="https://doi.org/10.1016/j.snb.2022.132243"><img src="assets/pub-pb-sensor.svg" width="160" alt="Conceptual illustration"></a><br><sub>Conceptual illustration</sub> |
+
+Graphical abstract: Shiri et al., Chemical Science, DOI [10.1039/d5sc06553d](https://doi.org/10.1039/d5sc06553d); reproduced unchanged under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Other preview illustrations are original conceptual graphics, not figures from the publications.
 
 [Complete publication record at UTAS](https://discover.utas.edu.au/Morteza.Jamshidi/publications) · [Google Scholar](https://scholar.google.com/citations?user=aqqP0bsAAAAJ&hl=en)
 
@@ -120,4 +131,4 @@ I use molecular and periodic electronic-structure calculations and molecular dyn
 - [First-principles CO₂ reduction workflow](https://github.com/Mor-cod/co2rr-first-principles)
 - [IBX-solubility machine-learning interatomic potential](https://github.com/Mor-cod/ibx-solubility-mlip)
 
-The animated graphics are conceptual research illustrations, not experimental or calculated data. Submitted and active projects are labelled separately from peer-reviewed publications. Raw research data, unpublished figures and private project repositories are not included in this public profile.
+The animated graphics are conceptual research illustrations; reproduced published figures and the journal cover are expressly identified and credited. Submitted and active projects are labelled separately from peer-reviewed publications. Raw research data, unpublished figures and private project repositories are not included in this public profile.
